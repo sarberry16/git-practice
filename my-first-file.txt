@@ -1,0 +1,7 @@
+Hello Git World! 🌍
+
+This is my very first file tracked by Git.
+Today I'm learning version control!
+
+Created by: Sarah Berry
+Date: October 2025
